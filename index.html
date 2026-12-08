@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Boyidapu Poorvankar — B.Sc student and aspiring web developer." />
+  <title>Boyidapu Poorvankar | Aspiring Web Developer</title>
+
+  <!-- Google Fonts: readable, professional typefaces -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVIGATION BAR ============ -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-container" aria-label="Main navigation">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Poorvankar<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <!-- Hamburger button (visible on mobile only) -->
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ HOME / HERO SECTION ============ -->
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <p class="hero-greeting">Hi, my name is</p>
+        <h1 class="hero-name">Boyidapu <span class="accent">Poorvankar</span></h1>
+        <h2 class="hero-title">B.Sc Student <span class="divider">|</span> Aspiring Web Developer</h2>
+        <p class="hero-intro">
+          I am a first-year B.Sc student at SBVP College, currently learning the
+          fundamentals of web development with HTML and CSS. I am looking for
+          entry-level opportunities and internships where I can learn, grow, and
+          contribute as a web developer.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View My Projects</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+      <!-- Decorative scroll hint -->
+      <a href="#about" class="scroll-hint" aria-label="Scroll down to About section">
+        <span class="scroll-mouse"></span>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ME SECTION ============ -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title"><span class="section-number">01.</span> About Me</h2>
+        <div class="about-grid reveal">
+          <div class="about-text">
+            <p>
+              Hello! I'm <strong>Boyidapu Poorvankar</strong>, a first-year B.Sc student
+              at <strong>SBVP College</strong>. I have recently started my journey into
+              web development and I'm genuinely excited about building things for the web.
+            </p>
+            <p>
+              So far, I have been learning the basics of <strong>HTML</strong> and
+              <strong>CSS</strong>, and I practice by building small pages — including
+              this portfolio website itself, which is my academic project.
+            </p>
+            <p>
+              My goal is to keep improving my programming skills step by step and to find
+              <strong>entry-level opportunities or internships</strong> in web development
+              where I can learn from real projects and experienced developers.
+            </p>
+          </div>
+          <div class="about-card">
+            <h3>Quick Facts</h3>
+            <ul class="facts-list">
+              <li><span class="fact-label">Name:</span> Boyidapu Poorvankar</li>
+              <li><span class="fact-label">Course:</span> B.Sc — 1st Year</li>
+              <li><span class="fact-label">College:</span> SBVP College</li>
+              <li><span class="fact-label">Learning:</span> HTML &amp; CSS</li>
+              <li><span class="fact-label">Goal:</span> Web Development Internship</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS SECTION ============ -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title"><span class="section-number">02.</span> Skills</h2>
+        <p class="section-subtitle">
+          Technologies I am currently learning — building a strong foundation, one step at a time.
+        </p>
+        <div class="skills-grid reveal">
+          <!-- HTML skill card -->
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <!-- Inline SVG icon: code brackets -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>HTML</h3>
+            <span class="skill-level">Basic</span>
+            <p>Learning to structure web pages with semantic elements, headings, lists, links, images, and forms.</p>
+          </article>
+
+          <!-- CSS skill card -->
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <!-- Inline SVG icon: paintbrush / layers -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+            </div>
+            <h3>CSS</h3>
+            <span class="skill-level">Basic</span>
+            <p>Learning to style pages with colors, fonts, spacing, and simple layouts to make them look clean and readable.</p>
+          </article>
+
+          <!-- Currently learning card -->
+          <article class="skill-card skill-card-next">
+            <div class="skill-icon" aria-hidden="true">
+              <!-- Inline SVG icon: book / learning -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+              </svg>
+            </div>
+            <h3>What's Next</h3>
+            <span class="skill-level">Learning Path</span>
+            <p>Planning to learn JavaScript and more advanced CSS as I continue my studies.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS SECTION ============ -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title"><span class="section-number">03.</span> Projects</h2>
+        <p class="section-subtitle">My academic project — the starting point of my developer journey.</p>
+
+        <div class="projects-grid reveal">
+          <article class="project-card">
+            <div class="project-top">
+              <div class="project-folder" aria-hidden="true">
+                <!-- Inline SVG icon: folder -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+                </svg>
+              </div>
+              <span class="project-tag">Academic Project</span>
+            </div>
+            <h3 class="project-title">Personal Portfolio Website</h3>
+            <p class="project-desc">
+              A personal portfolio website built as my academic project to practice the
+              HTML and CSS skills I am learning. It presents my background, skills,
+              education, and contact details in a clean, responsive layout.
+            </p>
+            <ul class="project-tech">
+              <li>HTML</li>
+              <li>CSS</li>
+            </ul>
+            <div class="project-links">
+              <!-- PLACEHOLDER: replace "#" with your live demo URL when available -->
+              <a href="#" class="project-link placeholder-link" title="Add your live demo link here">🔗 Live Demo (coming soon)</a>
+              <!-- PLACEHOLDER: replace "#" with your GitHub repository URL when available -->
+              <a href="#" class="project-link placeholder-link" title="Add your GitHub repository link here">🐙 GitHub (coming soon)</a>
+            </div>
+          </article>
+
+          <!-- Placeholder card for future projects -->
+          <article class="project-card project-card-empty">
+            <div class="project-empty-inner">
+              <span class="project-empty-plus" aria-hidden="true">+</span>
+              <h3>More Projects Coming Soon</h3>
+              <p>As I learn more, new projects will appear here.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION SECTION ============ -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title"><span class="section-number">04.</span> Education</h2>
+        <div class="timeline reveal">
+          <div class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <h3>Bachelor of Science (B.Sc)</h3>
+              <p class="timeline-college">SBVP College</p>
+              <p class="timeline-status">Currently in 1st Year</p>
+              <!-- PLACEHOLDER: replace with your actual study dates, e.g. "2025 – 2028" -->
+              <p class="timeline-dates">[Start Year] – [Expected Graduation Year]</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title"><span class="section-number">05.</span> Contact</h2>
+        <p class="section-subtitle">
+          I'm open to entry-level opportunities and internships in web development.
+          Feel free to reach out!
+        </p>
+
+        <div class="contact-grid reveal">
+          <!-- Direct contact info -->
+          <div class="contact-info">
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <!-- Inline SVG icon: envelope -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3>Email</h3>
+                <a href="mailto:boyidapu06@gmail.com">boyidapu06@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <!-- Inline SVG icon: phone -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Phone</h3>
+                <a href="tel:+917893622007">+91 78936 22007</a>
+              </div>
+            </div>
+
+            <p class="contact-note">
+              <strong>Note:</strong> This form sends your message directly to my
+              inbox using <strong>Web3Forms</strong> — a free, secure form service.
+              You don't need to open any email application; just fill in the
+              form and click "Send Message".
+            </p>
+          </div>
+
+          <!-- Contact form (sends messages via Web3Forms — see script.js) -->
+          <form class="contact-form" id="contactForm" novalidate>
+            <!-- Web3Forms settings (invisible to visitors) -->
+            <input type="hidden" name="access_key" value="70d6dbb3-8be6-49f7-8d4f-ce79fa52e3cb" />
+            <input type="hidden" name="from_name" value="Portfolio Website" />
+            <!-- Honeypot field: hidden from humans, catches spam bots -->
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" aria-hidden="true" />
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your.email@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject <span class="label-optional">(optional)</span></label>
+              <input type="text" id="subject" name="subject" placeholder="What is this about?" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <!-- Status message shown after submitting (filled by script.js) -->
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <p>Designed &amp; built by <span class="accent">Boyidapu Poorvankar</span></p>
+      <p class="footer-small">© <span id="year"></span> · Built with HTML, CSS &amp; JavaScript</p>
+    </div>
+  </footer>
+
+  <!-- Back-to-top button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
